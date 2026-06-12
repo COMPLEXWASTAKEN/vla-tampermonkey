@@ -6,19 +6,17 @@ Unlocks copy/paste on lesson questions and keeps your session alive automaticall
 
 ---
 
-## One-click install
+## Install
 
 **Requires [Tampermonkey](https://www.tampermonkey.net/)** (Chrome, Edge, or Firefox).
 
-[![Install with Tampermonkey](https://img.shields.io/badge/Install-Tampermonkey-0066cc?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bS0yIDE1bC01LTUgMS40MS0xLjQxTDEwIDE0LjE3bDcuNTktNy41OUwxOSA4bC05IDl6Ii8+PC9zdmc+)](https://raw.githubusercontent.com/COMPLEXWASTAKEN/vla-tampermonkey/main/vla-enable-copy-paste.user.js)
+[![Install with Tampermonkey](https://img.shields.io/badge/Install-Tampermonkey-0066cc?style=for-the-badge)](https://raw.githubusercontent.com/COMPLEXWASTAKEN/vla-tampermonkey/main/vla-enable-copy-paste.user.js)
 
-Click the badge above → Tampermonkey opens → **Install**.
+Or open this link directly:
 
-### Install page (optional)
+**https://raw.githubusercontent.com/COMPLEXWASTAKEN/vla-tampermonkey/main/vla-enable-copy-paste.user.js**
 
-Enable **GitHub Pages** (Settings → Pages → source: `main` / `/docs`) for a nicer landing page:
-
-`https://COMPLEXWASTAKEN.github.io/vla-tampermonkey/`
+Tampermonkey will prompt you to install. Confirm and reload any open VLA tabs.
 
 ---
 
@@ -45,23 +43,6 @@ Works on `LessonRead.aspx`, `LessonQuestions.aspx`, and other student pages that
 2. Open **Tampermonkey → Create a new script**.
 3. Paste the contents of [`vla-enable-copy-paste.user.js`](./vla-enable-copy-paste.user.js).
 4. Save (`Ctrl+S`).
-
----
-
-## Push to GitHub
-
-Repo is configured for **COMPLEXWASTAKEN**. Create the repo on GitHub first, then:
-
-```powershell
-cd "C:\Users\derek\Desktop\Trusted\Tools\browser_tools\virtuallearningacademy"
-git add .
-git commit -m "Add VLA Toolkit Tampermonkey userscript"
-git branch -M main
-git remote add origin https://github.com/COMPLEXWASTAKEN/vla-tampermonkey.git
-git push -u origin main
-```
-
-Then enable **GitHub Pages** from the `/docs` folder if you want the install landing page.
 
 ---
 

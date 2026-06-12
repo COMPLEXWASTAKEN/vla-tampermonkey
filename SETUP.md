@@ -1,11 +1,5 @@
-# Setup
-
-GitHub username is configured as **COMPLEXWASTAKEN**.
-
-Install link (after push):
+# Install
 
 https://raw.githubusercontent.com/COMPLEXWASTAKEN/vla-tampermonkey/main/vla-enable-copy-paste.user.js
 
-GitHub Pages install page (after enabling Pages from `/docs`):
-
-https://complexwastaken.github.io/vla-tampermonkey/
+Open the link with Tampermonkey installed — it will offer to install the script.
