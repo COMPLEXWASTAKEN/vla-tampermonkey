@@ -1,14 +1,14 @@
 // ==UserScript==
 // @name         VLA Toolkit — Copy/Paste & Session Keep-Alive
-// @namespace    https://github.com/COMPLEXWASTAKEN/virtuallearningacademy
+// @namespace    https://github.com/COMPLEXWASTAKEN/vla-tampermonkey
 // @version      1.4.0
 // @description  Unlocks copy/paste on Virtual Learning Academy lesson questions and keeps your session alive automatically.
 // @author       COMPLEXWASTAKEN
 // @license      MIT
-// @homepageURL  https://github.com/COMPLEXWASTAKEN/virtuallearningacademy#readme
-// @supportURL   https://github.com/COMPLEXWASTAKEN/virtuallearningacademy/issues
-// @updateURL    https://raw.githubusercontent.com/COMPLEXWASTAKEN/virtuallearningacademy/main/vla-enable-copy-paste.user.js
-// @downloadURL  https://raw.githubusercontent.com/COMPLEXWASTAKEN/virtuallearningacademy/main/vla-enable-copy-paste.user.js
+// @homepageURL  https://github.com/COMPLEXWASTAKEN/vla-tampermonkey#readme
+// @supportURL   https://github.com/COMPLEXWASTAKEN/vla-tampermonkey/issues
+// @updateURL    https://raw.githubusercontent.com/COMPLEXWASTAKEN/vla-tampermonkey/main/vla-enable-copy-paste.user.js
+// @downloadURL  https://raw.githubusercontent.com/COMPLEXWASTAKEN/vla-tampermonkey/main/vla-enable-copy-paste.user.js
 // @match        https://virtuallearningacademy.net/Student/*
 // @match        https://www.virtuallearningacademy.net/Student/*
 // @run-at       document-start

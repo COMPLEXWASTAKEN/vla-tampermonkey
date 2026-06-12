@@ -10,7 +10,7 @@ Unlocks copy/paste on lesson questions and keeps your session alive automaticall
 
 **Requires [Tampermonkey](https://www.tampermonkey.net/)** (Chrome, Edge, or Firefox).
 
-[![Install with Tampermonkey](https://img.shields.io/badge/Install-Tampermonkey-0066cc?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bS0yIDE1bC01LTUgMS40MS0xLjQxTDEwIDE0LjE3bDcuNTktNy41OUwxOSA4bC05IDl6Ii8+PC9zdmc+)](https://raw.githubusercontent.com/COMPLEXWASTAKEN/virtuallearningacademy/main/vla-enable-copy-paste.user.js)
+[![Install with Tampermonkey](https://img.shields.io/badge/Install-Tampermonkey-0066cc?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI2ZmZiIgZD0iTTEyIDJDNi40OCAyIDIgNi40OCAyIDEyczQuNDggMTAgMTAgMTAgMTAtNC40OCAxMC0xMFMxNy41MiAyIDEyIDJ6bS0yIDE1bC01LTUgMS40MS0xLjQxTDEwIDE0LjE3bDcuNTktNy41OUwxOSA4bC05IDl6Ii8+PC9zdmc+)](https://raw.githubusercontent.com/COMPLEXWASTAKEN/vla-tampermonkey/main/vla-enable-copy-paste.user.js)
 
 Click the badge above → Tampermonkey opens → **Install**.
 
@@ -18,7 +18,7 @@ Click the badge above → Tampermonkey opens → **Install**.
 
 Enable **GitHub Pages** (Settings → Pages → source: `main` / `/docs`) for a nicer landing page:
 
-`https://COMPLEXWASTAKEN.github.io/virtuallearningacademy/`
+`https://COMPLEXWASTAKEN.github.io/vla-tampermonkey/`
 
 ---
 
@@ -57,7 +57,7 @@ cd "C:\Users\derek\Desktop\Trusted\Tools\browser_tools\virtuallearningacademy"
 git add .
 git commit -m "Add VLA Toolkit Tampermonkey userscript"
 git branch -M main
-git remote add origin https://github.com/COMPLEXWASTAKEN/virtuallearningacademy.git
+git remote add origin https://github.com/COMPLEXWASTAKEN/vla-tampermonkey.git
 git push -u origin main
 ```
 
